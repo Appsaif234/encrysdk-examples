@@ -92,7 +92,7 @@ See [`demo.mjs`](./demo.mjs) for the full runnable script covering create, searc
 
 ## Links & contact
 
-- **Website:** [https://encrysdk.aipromptech.com](https://YOUR_WEBSITE_URL) *(replace with your custom domain before publishing)*
+- **Website:** [https://encrysdk.aipromptech.com](https://encrysdk.aipromptech.com) *(replace with your custom domain before publishing)*
 - **npm package:** [https://www.npmjs.com/package/@encrysdk/sdk](https://www.npmjs.com/package/@encrysdk/sdk)
 - **Email:** [encrysdk@aipromptech.com](mailto:encrysdk@aipromptech.com)
 
